@@ -49,7 +49,11 @@ means for each outer iteration were calculated to ascertain if the difference
 in split proportions were having any effect on accuracy and F1 score. The means
 for Task III can be seen on the following page in Table 1.
 
-The full code is available in Appendix B.
+The full code is available in Appendix B and at:
+
+> [https://github.com/wemberlynn/CSCI460F2026_Programming_Assignment1][GH]
+
+[GH]: https://github.com/wemberlynn/CSCI460F2026_Programming_Assignment1
 
 \setstretch{1.0} \newpage
 
