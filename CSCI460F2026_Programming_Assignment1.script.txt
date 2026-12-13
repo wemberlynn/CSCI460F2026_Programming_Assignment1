@@ -1,0 +1,172 @@
+Script started on 2026-12-12 20:41:19-05:00 [TERM="xterm-256color" TTY="/dev/pts/1" COLUMNS="94" LINES="40"]
+]666;vte.shell.postexec=0\]7;file://barnacle/home/wembers/School/460csci/CSCI460F2026_Programming_Assignment1\]0;wembers@barnacle:~/School/460csci/CSCI460F2026_Programming_Assignment1\]666;vte.shell.precmd!\[?2004h]0;wembers@barnacle: ~/School/460csci/CSCI460F2026_Programming_Assignment1[01;32mwembers@barnacle[00m:[01;34m~/School/460csci/CSCI460F2026_Programming_Assignment1[00m$ ./CSCI460F2026_Programming_Assignment1.bash 
+[?2004l]133;C\]666;vte.shell.preexec!\+ findpython
+++ which python3
++ export PYCMD=/usr/bin/python3
++ PYCMD=/usr/bin/python3
+++ which pip3
++ export PIPCMD=/usr/bin/pip3
++ PIPCMD=/usr/bin/pip3
++ /usr/bin/python3 --version
+Python 3.14.4
++ /usr/bin/pip3 --version
+pip 25.1.1 from /usr/lib/python3/dist-packages/pip (python 3.14)
+++ dirname ./CSCI460F2026_Programming_Assignment1.bash
++ /usr/bin/python3 ./CSCI460F2026_Programming_Assignment1.py
+Task II Results
+   Iteration    Accuracy          F1
+           1    0.849823    0.839936
+           2    0.842451    0.831190
+           3    0.842746    0.831669
+           4    0.843704    0.834028
+           5    0.841861    0.831027
+           6    0.845400    0.835614
+           7    0.847759    0.838575
+           8    0.848570    0.840054
+           9    0.844810    0.835390
+          10    0.847906    0.837811
+        mean    0.845503    0.835529
+       stdev    0.002845    0.003507
+Task III Results - Iteration 1 (Training-Testing: 10%-90%)
+   Iteration    Accuracy          F1
+           1    0.834431    0.822576
+           2    0.839617    0.828641
+           3    0.849865    0.841836
+           4    0.841140    0.830885
+           5    0.848341    0.836341
+           6    0.850528    0.841440
+           7    0.846670    0.836842
+           8    0.846129    0.836768
+           9    0.840477    0.830193
+          10    0.844065    0.836275
+        mean    0.844126    0.834180
+       stdev    0.005150    0.006021
+Task III Results - Iteration 2 (Training-Testing: 20%-80%)
+   Iteration    Accuracy          F1
+           1    0.842185    0.830442
+           2    0.860599    0.853142
+           3    0.845033    0.835278
+           4    0.837762    0.826580
+           5    0.845697    0.836479
+           6    0.847107    0.838043
+           7    0.838674    0.827785
+           8    0.849457    0.840421
+           9    0.844535    0.832884
+          10    0.847715    0.836625
+        mean    0.845876    0.835768
+       stdev    0.006398    0.007565
+Task III Results - Iteration 3 (Training-Testing: 30%-70%)
+   Iteration    Accuracy          F1
+           1    0.846183    0.836274
+           2    0.844066    0.833368
+           3    0.847415    0.837916
+           4    0.847036    0.838166
+           5    0.839832    0.829346
+           6    0.847921    0.838562
+           7    0.846341    0.835397
+           8    0.840148    0.829290
+           9    0.842960    0.832782
+          10    0.843624    0.833975
+        mean    0.844553    0.834508
+       stdev    0.002923    0.003396
+Task III Results - Iteration 4 (Training-Testing: 40%-60%)
+   Iteration    Accuracy          F1
+           1    0.844030    0.833793
+           2    0.844325    0.835026
+           3    0.843735    0.834123
+           4    0.839385    0.828020
+           5    0.845025    0.836010
+           6    0.849854    0.841503
+           7    0.849523    0.839721
+           8    0.848011    0.838049
+           9    0.839385    0.828244
+          10    0.844767    0.834621
+        mean    0.844804    0.834911
+       stdev    0.003633    0.004366
+Task III Results - Iteration 5 (Training-Testing: 50%-50%)
+   Iteration    Accuracy          F1
+           1    0.841591    0.831179
+           2    0.847828    0.838760
+           3    0.831815    0.818772
+           4    0.851013    0.842595
+           5    0.852207    0.844210
+           6    0.845041    0.835693
+           7    0.847740    0.839708
+           8    0.849686    0.841071
+           9    0.853092    0.844732
+          10    0.842652    0.832757
+        mean    0.846266    0.836948
+       stdev    0.006377    0.007859
+Task III Results - Iteration 6 (Training-Testing: 60%-40%)
+   Iteration    Accuracy          F1
+           1    0.837490    0.826648
+           2    0.848161    0.838874
+           3    0.850594    0.842905
+           4    0.842577    0.831948
+           5    0.844346    0.834684
+           6    0.847387    0.838725
+           7    0.842521    0.831816
+           8    0.840807    0.830948
+           9    0.844733    0.835631
+          10    0.843848    0.833801
+        mean    0.844247    0.834598
+       stdev    0.003788    0.004682
+Task III Results - Iteration 7 (Training-Testing: 70%-30%)
+   Iteration    Accuracy          F1
+           1    0.849307    0.840891
+           2    0.845916    0.836008
+           3    0.849454    0.840758
+           4    0.846653    0.836961
+           5    0.850413    0.841786
+           6    0.837659    0.826897
+           7    0.841861    0.830100
+           8    0.844736    0.835384
+           9    0.846874    0.836986
+          10    0.839059    0.828377
+        mean    0.845193    0.835415
+       stdev    0.004391    0.005320
+Task III Results - Iteration 8 (Training-Testing: 80%-20%)
+   Iteration    Accuracy          F1
+           1    0.844078    0.834281
+           2    0.844410    0.834484
+           3    0.839213    0.827363
+           4    0.841535    0.830615
+           5    0.853257    0.844342
+           6    0.842641    0.832862
+           7    0.843415    0.834324
+           8    0.845737    0.835230
+           9    0.840097    0.829227
+          10    0.846179    0.836073
+        mean    0.844056    0.833880
+       stdev    0.003944    0.004626
+Task III Results - Iteration 9 (Training-Testing: 90%-10%)
+   Iteration    Accuracy          F1
+           1    0.847634    0.836796
+           2    0.842990    0.830907
+           3    0.841221    0.831597
+           4    0.842548    0.831307
+           5    0.852278    0.843575
+           6    0.840336    0.830930
+           7    0.842990    0.832951
+           8    0.840557    0.829633
+           9    0.844759    0.834919
+          10    0.844980    0.834774
+        mean    0.844029    0.833739
+       stdev    0.003658    0.004116
+Task III Metatable
+   Iteration    Accuracy          F1
+           1    0.844126    0.834180
+           2    0.845876    0.835768
+           3    0.844553    0.834508
+           4    0.844804    0.834911
+           5    0.846266    0.836948
+           6    0.844247    0.834598
+           7    0.845193    0.835415
+           8    0.844056    0.833880
+           9    0.844029    0.833739
+        mean    0.844795    0.834883
+       stdev    0.000824    0.001022
+]666;vte.shell.postexec=0\]7;file://barnacle/home/wembers/School/460csci/CSCI460F2026_Programming_Assignment1\]0;wembers@barnacle:~/School/460csci/CSCI460F2026_Programming_Assignment1\]666;vte.shell.precmd!\[?2004h]0;wembers@barnacle: ~/School/460csci/CSCI460F2026_Programming_Assignment1[01;32mwembers@barnacle[00m:[01;34m~/School/460csci/CSCI460F2026_Programming_Assignment1[00m$ exit
+[?2004l]133;C\]666;vte.shell.preexec!\exit
+
+Script done on 2026-12-12 20:41:33-05:00 [COMMAND_EXIT_CODE="0"]
