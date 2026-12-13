@@ -10,10 +10,10 @@
 IFS=$'\n\t'
 set -euxo pipefail
 
-# Find python and pip commands. Needs to be rerun inside the venv.
+# Find python and pip commands. Needs to be rerun inside a venv.
 findpython() {
-  PYCMD="$(which python3 || which python || which false)"
-  PIPCMD="$(which pip3 || which pip || which false)"
+  export PYCMD="$(which python3 || which python || which false)"
+  export PIPCMD="$(which pip3 || which pip || which false)"
   if ! "$PYCMD" --version; then
     echo 'Python not found!'; exit 1
   fi
@@ -25,3 +25,4 @@ findpython() {
 findpython
 
 # TODO project test and run script
+"$PYCMD" "$(dirname "$0")/CSCI460F2026_Programming_Assignment1.py"
