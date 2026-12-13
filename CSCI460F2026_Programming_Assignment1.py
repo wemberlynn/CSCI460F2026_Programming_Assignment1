@@ -47,6 +47,7 @@ def train_and_predict(X, y, test_size=0.3):
     X_train, X_test, y_train, y_test = train_test_split(X, y,
                                                         test_size=test_size,
                                                         stratify=y)
+    #print(f"Training-Testing: {len(y_train)}-{len(y_test)}")
     # Train the model on the training dataset.
     nb = GaussianNB()
     nb.fit(X_train, y_train)
